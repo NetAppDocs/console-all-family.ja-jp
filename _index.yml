@@ -1,0 +1,26 @@
+---
+product-family:
+  title: NetApp Console と NetApp Console ローカル展開
+  lead: NetApp は、NetApp Console と NetApp Console local deployment という2つの方法で統合ストレージ管理プラットフォームを実行できます。両者は共通の基盤を共有していますが、アーキテクチャ、接続性、機能範囲、および運用モデルにおいて異なります。
+  summary: NetAppは、統合ストレージ管理プラットフォームを実行するための2つの方法を提供しています：NetApp ConsoleとNetApp Consoleローカル展開。両者は共通の基盤を共有していますが、アーキテクチャ、接続性、機能範囲、および運用モデルにおいて異なります。
+  sidebarlinks:
+  - title: All
+    tags: all
+    class: active
+  - title: NetApp Console
+    tags: console
+  - title: NetApp Console ローカル展開
+    tags: console-local
+  tiles:
+  - title: NetApp Console と NetApp Console ローカル展開について学ぶ
+    url: intro-family.html
+    summary: NetApp Console ローカルデプロイメントと NetApp Console を比較します。
+    tags: all, console, console-local
+  - title: NetApp Console
+    url: "../console-family/index.html"
+    summary: NetApp Console がハイブリッド クラウド ストレージ環境の管理にどのように役立つかについて説明します。
+    tags: console, all
+  - title: NetApp Console ローカル展開
+    url: "../console-local-family/index.html"
+    summary: NetApp Console のローカル展開が、単一の安全なコントロールプレーンからオンプレミス環境でチームにインテリジェントなフリート管理機能を提供する方法について説明します。
+    tags: console-local, all
