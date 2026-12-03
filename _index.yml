@@ -12,15 +12,15 @@ product-family:
   - title: NetApp Console ローカル展開
     tags: console-local
   tiles:
-  - title: NetApp Console と NetApp Console ローカル展開について学ぶ
+  - title: NetApp Console と NetApp Console ローカル展開の比較
     url: intro-family.html
-    summary: NetApp Console ローカルデプロイメントと NetApp Console を比較します。
+    summary: NetApp Consoleローカル展開とNetApp Consoleの違いを探ります。
     tags: all, console, console-local
-  - title: NetApp Console
+  - title: NetApp Console について
     url: "../console-family/index.html"
     summary: NetApp Console がハイブリッド クラウド ストレージ環境の管理にどのように役立つかについて説明します。
     tags: console, all
-  - title: NetApp Console ローカル展開
+  - title: NetApp Console のローカル展開について
     url: "../console-local-family/index.html"
     summary: NetApp Console のローカル展開が、単一の安全なコントロールプレーンからオンプレミス環境でチームにインテリジェントなフリート管理機能を提供する方法について説明します。
     tags: console-local, all

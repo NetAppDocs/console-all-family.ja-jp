@@ -54,8 +54,6 @@
   <block id="e530c3842e1a5df5bdcfc6a55e8c5d48" category="sidebar">NetAppは、統合ストレージ管理プラットフォームを実行するための2つの方法を提供しています：NetApp ConsoleとNetApp Consoleローカル展開。両者は共通の基盤を共有していますが、アーキテクチャ、接続性、機能範囲、および運用モデルにおいて異なります。</block>
   <block id="4b52952752b150bbdc82bf93e2904205" category="sidebar">NetApp Console と NetApp Console ローカル展開</block>
   <block id="b1c94ca2fbc3e78fc30069c8d0f01680" category="sidebar">All</block>
-  <block id="5d36c82351500fc236fe9d9691648f1a" category="sidebar">NetApp Console と NetApp Console ローカル展開について学ぶ</block>
-  <block id="5cd0a80889caa5e2b927a2adbed539cf" category="sidebar">NetApp Console ローカルデプロイメントと NetApp Console を比較します。</block>
   <block id="5a019da3367b24bc2b788313b9b9707e" category="sidebar">NetApp Console がハイブリッド クラウド ストレージ環境の管理にどのように役立つかについて説明します。</block>
   <block id="7fcb017442ae9c2cb27559e9f3b952a7" category="sidebar">NetApp Console のローカル展開が、単一の安全なコントロールプレーンからオンプレミス環境でチームにインテリジェントなフリート管理機能を提供する方法について説明します。</block>
   <block id="e8823bef19fa13439f3ec13fdb71c5bb" category="sidebar">NetApp Console ローカルデプロイについて</block>
@@ -80,4 +78,5 @@
   <block id="71a46466d77d0cd5d50207eac1b0c7fb" category="cell">NetApp Consoleアプリケーション（インターネットまたはVMアクセス）</block>
   <block id="9fa7efb17129a6005852b17bc36e6f80" category="cell">ConsoleローカルデプロイメントVM</block>
   <block id="35002e1151d3e594f5c4f20b6a015e90" category="cell">管理トラフィックは、AutoSupportメッセージ、Amazon S3またはAzure Blob StorageへのBackup and Recoveryのバックアップ、および設定した大規模言語モデルエンドポイントへのリクエストを除き、お客様の環境内に留まります。</block>
+  <block id="3400d2c376fc2e45791a142826cadb39" category="sidebar">NetApp Consoleローカル展開とNetApp Consoleの違いを探ります。</block>
 </blocks>
