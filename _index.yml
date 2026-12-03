@@ -18,9 +18,9 @@ product-family:
     tags: all, console, console-local
   - title: NetApp Console について
     url: "../console-family/index.html"
-    summary: NetApp Console がハイブリッド クラウド ストレージ環境の管理にどのように役立つかについて説明します。
+    summary: NetApp Consoleがハイブリッド クラウド ストレージ環境の管理にどのように役立つかをご確認ください。
     tags: console, all
   - title: NetApp Console のローカル展開について
     url: "../console-local-family/index.html"
-    summary: NetApp Console のローカル展開が、単一の安全なコントロールプレーンからオンプレミス環境でチームにインテリジェントなフリート管理機能を提供する方法について説明します。
+    summary: NetApp Consoleのローカル導入により、1つのセキュアなコントロール プレーンからオンプレミス環境におけるインテリジェントなフリート管理をチームに提供する方法をご確認ください。
     tags: console-local, all
